@@ -1,4 +1,4 @@
-//Exp 2 a) Static members
+//Exp 2 a) Static members-
 #include <iostream>
 using namespace std;
 
